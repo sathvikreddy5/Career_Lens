@@ -8,6 +8,7 @@ datasource db {
   provider = "postgresql"
 }
 
+
 // =====================================================
 // USER
 // =====================================================
@@ -26,9 +27,7 @@ model User {
 practiceProgress PracticeProgress[]
 }
 
-// =====================================================
 // CAREER PROFILE
-// =====================================================
 
 model CareerProfile {
   id     String @id @default(cuid())

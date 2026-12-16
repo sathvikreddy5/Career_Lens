@@ -9,9 +9,7 @@ datasource db {
 }
 
 
-// =====================================================
 // USER
-// =====================================================
 
 model User {
   id           String @id @default(cuid())
@@ -58,9 +56,7 @@ model CareerProfile {
   skillAssessments SkillAssessment[]
 }
 
-// =====================================================
 // SKILL ASSESSMENT
-// =====================================================
 
 model SkillAssessment {
   id              String @id @default(cuid())

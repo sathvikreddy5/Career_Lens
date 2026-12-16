@@ -113,9 +113,7 @@ model OpportunityPosting {
   @@index([createdAt])
 }
 
-// =====================================================
 // PRACTICE PROGRESS
-// =====================================================
 
 model PracticeProgress {
   id String @id @default(cuid())

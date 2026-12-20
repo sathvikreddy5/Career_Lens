@@ -176,7 +176,6 @@ This allows the assistant to provide more relevant guidance within the platform.
                        Career Lens AI
 ```
 
----
 
 # 🔄 Frontend & Backend Architecture
 

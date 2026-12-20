@@ -42,7 +42,6 @@ CareerShield AI
 
 ---
 
-## ✨ Key Features
 
 ### 🎯 Career Readiness
 

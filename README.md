@@ -110,7 +110,6 @@ The system returns relevant warnings and a risk assessment.
 
 > Career Lens provides safety signals and does not guarantee that an opportunity is legitimate or fraudulent.
 
----
 
 ### 🤖 Career Lens AI
 

@@ -6,7 +6,6 @@ Career Lens is a career-readiness and opportunity-safety platform designed for c
 
 It helps students understand **what skills they need for their target role, what they are currently missing, what they should learn and practice next, and whether a job or internship opportunity contains potential warning signs.**
 
----
 
 ## 🚀 Overview
 

@@ -407,7 +407,6 @@ Progress Tracking
 
 This allows students to move beyond simply knowing what they are missing and actually work on those skills.
 
----
 
 # 💻 Practice & Progress Tracking
 

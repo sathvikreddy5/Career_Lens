@@ -211,7 +211,6 @@ const HistoryDetail = () => {
               Submitted opportunity
             </h2>
           </div>
-
           <div className="p-5 sm:p-6">
             <div className="whitespace-pre-wrap rounded-xl bg-[#F6F7F9] p-4 text-sm leading-7 text-[#667085]">
               {analysis.description}
@@ -318,5 +317,4 @@ const HistoryDetail = () => {
     </div>
   );
 };
-
 export default HistoryDetail;

@@ -70,7 +70,6 @@ const OpportunitySafety = () => {
 
   const handleAnalyze = async (event) => {
     event.preventDefault();
-
     setError("");
     setAnalysis(null);
 
@@ -85,7 +84,6 @@ const OpportunitySafety = () => {
       setLoading(true);
 
       const formData = new FormData();
-
       formData.append("companyName", form.companyName);
       formData.append("contactEmail", form.contactEmail);
       formData.append("description", form.description);
@@ -129,7 +127,6 @@ const OpportunitySafety = () => {
     if (fileInputRef.current) {
       fileInputRef.current.value = "";
     }
-
     setAnalysis(null);
     setError("");
   };
